@@ -41,22 +41,22 @@ Total: **11,679** lines of code across **43** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 19 · **Merged PRs**: 156 · **Open PRs**: 24 · **Closed issues**: 110 · **Open issues**: 4 · **Commits**: 659
+- **Releases**: 19 · **Merged PRs**: 156 · **Open PRs**: 25 · **Closed issues**: 110 · **Open issues**: 4 · **Commits**: 659
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 12 | 24 | 1 | 1 | 46 |
-| last60d | 2026-10-03 | 0 | 19 | 24 | 1 | 2 | 69 |
-| 90d | 2026-09-03 | 0 | 23 | 24 | 1 | 2 | 74 |
-| last180d | 2026-06-05 | 0 | 34 | 24 | 1 | 2 | 85 |
-| 360d | 2025-12-07 | 1 | 56 | 24 | 3 | 2 | 113 |
-| last720d | 2024-12-12 | 2 | 57 | 24 | 14 | 2 | 164 |
+| 30d | 2026-11-04 | 0 | 12 | 25 | 1 | 1 | 46 |
+| last60d | 2026-10-05 | 0 | 19 | 25 | 1 | 2 | 69 |
+| 90d | 2026-09-05 | 0 | 23 | 25 | 1 | 2 | 74 |
+| last180d | 2026-06-07 | 0 | 34 | 25 | 1 | 2 | 85 |
+| 360d | 2025-12-09 | 1 | 56 | 25 | 3 | 2 | 113 |
+| last720d | 2024-12-14 | 2 | 57 | 25 | 14 | 2 | 164 |
 
 ## Distribution status
 
-Reported by **11** distros on [repology.org](https://repology.org/project/haiti). **5** are ✅ on the latest upstream release, **5** are ⚠️ on an older version.
+Reported by **12** distros on [repology.org](https://repology.org/project/haiti). **5** are ✅ on the latest upstream release, **6** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
@@ -72,4 +72,4 @@ Install metadata for haiti lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T21:51:28Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T01:09:49Z._
