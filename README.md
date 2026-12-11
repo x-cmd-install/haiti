@@ -14,11 +14,11 @@ x install haiti
 
 ## Code insight
 
-Total: **11,679** lines of code across **43** files in the top 5 languages.
+Total: **11,749** lines of code across **43** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Json | 8,561 | 0 | 0 | 2 |
+| Json | 8,631 | 0 | 0 | 2 |
 | Html | 1,443 | 6 | 950 | 13 |
 | Css | 516 | 9 | 39 | 7 |
 | JavaScript | 484 | 25 | 48 | 10 |
@@ -33,7 +33,7 @@ Total: **11,679** lines of code across **43** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v4.0.0` (2026-01-01)
-- **Last commit**: 2026-12-05
+- **Last commit**: 2026-12-11
 
 ## Popularity
 
@@ -41,18 +41,27 @@ Total: **11,679** lines of code across **43** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 19 · **Merged PRs**: 157 · **Open PRs**: 24 · **Closed issues**: 110 · **Open issues**: 4 · **Commits**: 660
+- **Releases**: 19 · **Merged PRs**: 160 · **Open PRs**: 21 · **Closed issues**: 110 · **Open issues**: 4 · **Commits**: 663
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 12 | 24 | 1 | 1 | 42 |
-| last60d | 2026-10-11 | 0 | 17 | 24 | 1 | 2 | 70 |
-| 90d | 2026-09-11 | 0 | 24 | 24 | 1 | 2 | 75 |
-| last180d | 2026-06-13 | 0 | 35 | 24 | 1 | 2 | 86 |
-| 360d | 2025-12-15 | 1 | 57 | 24 | 2 | 2 | 114 |
-| last720d | 2024-12-20 | 2 | 58 | 24 | 13 | 2 | 165 |
+| 30d | 2026-11-11 | 0 | 15 | 21 | 0 | 1 | 45 |
+| last60d | 2026-10-12 | 0 | 20 | 21 | 1 | 2 | 73 |
+| 90d | 2026-09-12 | 0 | 26 | 21 | 1 | 2 | 78 |
+| last180d | 2026-06-14 | 0 | 38 | 21 | 1 | 2 | 89 |
+| 360d | 2025-12-16 | 1 | 60 | 21 | 2 | 2 | 117 |
+| last720d | 2024-12-21 | 2 | 61 | 21 | 13 | 2 | 168 |
+
+## Distribution status
+
+Reported by **12** distros on [repology.org](https://repology.org/project/haiti). **5** are ✅ on the latest upstream release, **6** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `4.0.0` | ✅ latest |
+| Nix unstable | `3.0.0` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -63,4 +72,4 @@ Install metadata for haiti lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T16:12:25Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T15:14:24Z._
