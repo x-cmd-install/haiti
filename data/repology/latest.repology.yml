@@ -1,21 +1,3 @@
-- repo: homebrew
-  srcname: haiti
-  visiblename: haiti
-  version: 4.0.0
-  origversion: null
-  status: newest
-  summary: Hash type identifier
-- repo: nix_stable_25_05
-  srcname: haiti
-  visiblename: haiti
-  version: 3.0.0
-  origversion: null
-  status: outdated
-  summary: CLI tool to identify hash types
-  maintainers:
-    - katsho123@outlook.com
-  licenses:
-    - MIT
 - repo: aur
   srcname: haiti
   binname: haiti
@@ -32,8 +14,8 @@
   srcname: haiti
   binname: haiti
   visiblename: haiti
-  version: 4.0.0.r93.gbb919f0
-  origversion: 4.0.0.r93.gbb919f0-1
+  version: 4.0.0.r111.g358110f
+  origversion: 4.0.0.r111.g358110f-1
   status: outdated
   summary: Hash type identifier (CLI & lib).
   licenses:
@@ -70,6 +52,24 @@
     - unknown@pentoo.ch
   categories:
     - app-crypt
+- repo: homebrew
+  srcname: haiti
+  visiblename: haiti
+  version: 4.0.0
+  origversion: null
+  status: newest
+  summary: Hash type identifier
+- repo: nix_stable_25_05
+  srcname: haiti
+  visiblename: haiti
+  version: 3.0.0
+  origversion: null
+  status: outdated
+  summary: CLI tool to identify hash types
+  maintainers:
+    - katsho123@outlook.com
+  licenses:
+    - MIT
 - repo: nix_stable_25_11
   srcname: haiti
   visiblename: haiti
