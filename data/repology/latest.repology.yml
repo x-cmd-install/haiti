@@ -14,8 +14,8 @@
   srcname: haiti
   binname: haiti
   visiblename: haiti
-  version: 4.0.0.r111.g358110f
-  origversion: 4.0.0.r111.g358110f-1
+  version: 4.0.0.r114.g3d8bc5f
+  origversion: 4.0.0.r114.g3d8bc5f-1
   status: outdated
   summary: Hash type identifier (CLI & lib).
   licenses:
