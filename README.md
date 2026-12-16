@@ -14,11 +14,11 @@ x install haiti
 
 ## Code insight
 
-Total: **11,749** lines of code across **43** files in the top 5 languages.
+Total: **11,876** lines of code across **43** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Json | 8,631 | 0 | 0 | 2 |
+| Json | 8,758 | 0 | 0 | 2 |
 | Html | 1,443 | 6 | 950 | 13 |
 | Css | 516 | 9 | 39 | 7 |
 | JavaScript | 484 | 25 | 48 | 10 |
@@ -33,7 +33,7 @@ Total: **11,749** lines of code across **43** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v4.0.0` (2026-01-01)
-- **Last commit**: 2026-12-15
+- **Last commit**: 2026-12-16
 
 ## Popularity
 
@@ -41,18 +41,18 @@ Total: **11,749** lines of code across **43** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 19 · **Merged PRs**: 161 · **Open PRs**: 22 · **Closed issues**: 110 · **Open issues**: 4 · **Commits**: 664
+- **Releases**: 19 · **Merged PRs**: 171 · **Open PRs**: 12 · **Closed issues**: 110 · **Open issues**: 4 · **Commits**: 674
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 16 | 22 | 0 | 1 | 33 |
-| last60d | 2026-10-16 | 0 | 20 | 22 | 1 | 2 | 72 |
-| 90d | 2026-09-16 | 0 | 25 | 22 | 1 | 2 | 77 |
-| last180d | 2026-06-18 | 0 | 38 | 22 | 1 | 2 | 89 |
-| 360d | 2025-12-20 | 1 | 61 | 22 | 2 | 2 | 118 |
-| last720d | 2024-12-25 | 2 | 62 | 22 | 13 | 2 | 169 |
+| 30d | 2026-11-16 | 0 | 26 | 12 | 0 | 1 | 43 |
+| last60d | 2026-10-17 | 0 | 30 | 12 | 1 | 2 | 82 |
+| 90d | 2026-09-17 | 0 | 35 | 12 | 1 | 2 | 87 |
+| last180d | 2026-06-19 | 0 | 48 | 12 | 1 | 2 | 99 |
+| 360d | 2025-12-21 | 1 | 71 | 12 | 2 | 2 | 128 |
+| last720d | 2024-12-26 | 2 | 72 | 12 | 13 | 2 | 179 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for haiti lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T20:50:41Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T14:41:06Z._
