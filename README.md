@@ -37,7 +37,7 @@ Total: **11,876** lines of code across **43** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,016 · **Forks**: 64 · **Open issues**: 114 · **Contributors**: 7
+- **Stars**: 1,017 · **Forks**: 64 · **Open issues**: 114 · **Contributors**: 7
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **11,876** lines of code across **43** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 26 | 12 | 0 | 1 | 43 |
-| last60d | 2026-10-17 | 0 | 30 | 12 | 1 | 2 | 82 |
-| 90d | 2026-09-17 | 0 | 35 | 12 | 1 | 2 | 87 |
-| last180d | 2026-06-19 | 0 | 48 | 12 | 1 | 2 | 99 |
-| 360d | 2025-12-21 | 1 | 71 | 12 | 2 | 2 | 128 |
-| last720d | 2024-12-26 | 2 | 72 | 12 | 13 | 2 | 179 |
+| 30d | 2026-11-18 | 0 | 18 | 12 | 0 | 1 | 43 |
+| last60d | 2026-10-19 | 0 | 30 | 12 | 1 | 2 | 82 |
+| 90d | 2026-09-19 | 0 | 35 | 12 | 1 | 2 | 87 |
+| last180d | 2026-06-21 | 0 | 48 | 12 | 1 | 2 | 99 |
+| 360d | 2025-12-23 | 1 | 71 | 12 | 2 | 2 | 128 |
+| last720d | 2024-12-28 | 2 | 72 | 12 | 13 | 2 | 179 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for haiti lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T14:41:06Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:29:02Z._
