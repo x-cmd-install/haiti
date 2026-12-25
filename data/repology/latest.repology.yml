@@ -120,3 +120,15 @@
   version: 4.0.0
   origversion: null
   status: newest
+- repo: vaur
+  srcname: haiti
+  binname: haiti
+  visiblename: haiti
+  version: 4.0.0
+  origversion: 4.0.0-1
+  status: newest
+  summary: Hash type identifier (CLI & lib)
+  maintainers:
+    - noraj@aur
+  licenses:
+    - MIT
